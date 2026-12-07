@@ -1,0 +1,3 @@
+host=localhost
+puerto=5432
+entorno=desarrollo

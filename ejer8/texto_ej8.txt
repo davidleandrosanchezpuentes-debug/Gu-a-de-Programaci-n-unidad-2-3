@@ -1,0 +1,4 @@
+Python permite leer y escribir archivos fácilmente.
+Cada ejercicio se guarda en su propia carpeta.
+Practicar archivos en Python ayuda mucho.
+Fin del archivo de prueba.

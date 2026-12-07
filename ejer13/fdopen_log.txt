@@ -1,0 +1,6 @@
+Línea escrita mediante os.fdopen() en modo append.
+Segunda línea añadida en esta ejecución.
+Línea escrita mediante os.fdopen() en modo append.
+Segunda línea añadida en esta ejecución.
+Línea escrita mediante os.fdopen() en modo append.
+Segunda línea añadida en esta ejecución.

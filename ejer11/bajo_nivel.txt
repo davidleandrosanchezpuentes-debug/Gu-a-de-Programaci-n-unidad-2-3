@@ -1,0 +1,2 @@
+Primera línea escrita con descriptor de bajo nivel.
+Segunda línea con os.write().
